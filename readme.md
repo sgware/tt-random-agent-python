@@ -1,6 +1,6 @@
 # Tandem Tales Random Agent (Python)
 
-https://github.com/user-attachments/assets/33015024-952c-4c9e-9170-94be8700263f
+
 
 This repository provides a simple example of how to create a
 [Tandem Tales](https://sgware.github.io/tt) agent in Python that makes random
