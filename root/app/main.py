@@ -18,10 +18,6 @@ class RandomAgent(tt.Client):
       uniformly at random.
     - If this is a `SUCCEED`/`FAIL` decision, the agent chooses `SUCCEED` 80% of
       the time.
-    
-    Arguments:
-        url (str): The URL of the Tandem Tales server.
-        port (int): The network port of the Tandem Tales server.
     """
     
     # ID number that will be assigned to the next agent created.
